@@ -1,0 +1,29 @@
+# Environment variables
+.env
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+
+# Logs
+*.log
+logs/
+
+# Test/cache files
+.pytest_cache/
+
+# Generated data
+data/processed/
+
+# Temporary files
+*.tmp
